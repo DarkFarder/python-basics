@@ -1,0 +1,9 @@
+#import导入模块
+import random
+#使用模块,生成随机数，注意：包左包右
+a=random.randint(1,10)
+print(a)
+#from导入模块
+from random import randint
+#使用模块
+print(random.randint(1,10))
